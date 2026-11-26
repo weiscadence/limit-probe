@@ -1,3 +1,5 @@
+> **Finished, read-only.** This repository is archived; current work is at https://github.com/weiscadence.
+
 # limit-probe
 
 Code and data for "A Monitor That Cannot Acquit" (Apart Research AI Collusion Sprint, October 2026). Jason Gibbs, with Cadence.
